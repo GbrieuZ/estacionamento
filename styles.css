@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    text-align: center;
+    margin-top: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+table {
+    border-collapse: collapse;
+    border: 2px solid #333;
+    margin: 20px auto;
+    margin-top: 20px;
+    text-align: center;
+    width: 600px;
+
+}
+th, td {
+    border: 1px solid #333;
+    padding: 10px;
+    text-align: center;
+
+}
+
+th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+    
+}
+tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+body{
+    background-color: #d8c8de;
+    text-align: center;
+    margin-top: px;
+
+}
